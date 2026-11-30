@@ -1,2 +1,1 @@
-# .github
-Official organization profile for The 90th.
+# Official organization profile for The 90th.
