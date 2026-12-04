@@ -19,5 +19,5 @@
 - **[Project Name](#)** — Short description of your second flagship repository or product.
 
 ### 🤝 Connect With Us
-- 🌐 **Website:** [your-website.com](#)
-- 📧 **Contact:** contact@the90th.com
+- 🌐 **Website:** [https://the90th-landing.vercel.app/](#)
+- 📧 **Contact:** the90th.app@gmail.com
